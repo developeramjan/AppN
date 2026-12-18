@@ -1,0 +1,6 @@
+{
+  "name": "Burnline by Meterline",
+  "description": "Free, deterministic LLM cost optimizer and smart routing savings calculator crafted by developeramjan for Meterline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
